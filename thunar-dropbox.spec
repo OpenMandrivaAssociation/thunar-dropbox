@@ -3,11 +3,11 @@
 Summary:	Dropbox extension for Thunar
 Name:		thunar-dropbox
 Version:	0.3.2
-Release:	1
+Release:	2
 Source0:	https://github.com/Jeinzi/thunar-dropbox/archive/%{version}/%{name}-%{version}.tar.gz
 License:	GPLv3+
 Group:		Graphical desktop/Xfce
-Url:		https://www.softwarebakery.com/maato/thunar-dropbox.html
+Url:		https://github.com/Jeinzi/thunar-dropbox
 Requires:	thunar
 BuildRequires:	pkgconfig(thunarx-3)
 BuildRequires:  cmake ninja
